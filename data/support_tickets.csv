@@ -1,0 +1,18 @@
+
+message,category
+"My payment was deducted twice",Billing
+"I cannot login to my account",Account
+"My application keeps crashing",Technical
+"My delivery has not arrived",Delivery
+"I need a refund for my order",Billing
+"Unable to reset my password",Account
+"The website is showing an error",Technical
+"My package is delayed",Delivery
+"I was charged an incorrect amount",Billing
+"My account is locked",Account
+"App is not responding",Technical
+"I received the wrong product",Delivery
+"Payment failed but money was deducted",Billing
+"Please help me update my profile",Account
+"Internet connection error in the app",Technical
+"My order tracking is not updating",Delivery
